@@ -2,6 +2,11 @@
 
 Todas las modificaciones relevantes de este proyecto se documentan en este archivo.
 
+## [Unreleased] - cambios posteriores a v1.0
+
+### Added
+- REQ-007: cancelación de turno antes de ser atendido (`docs/SRS/SRS_v1.md`). Rama `change/REQ-007`.
+
 ## [v1.0] - 2026-07-27
 
 ### Baseline v1.0

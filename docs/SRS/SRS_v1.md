@@ -23,6 +23,7 @@ interfaz gráfica en esta versión.
 | REQ-002 | El sistema debe permitir consultar el turno actualmente en atención. |
 | REQ-003 | El sistema debe permitir avanzar la cola al siguiente turno disponible. |
 | REQ-004 | El sistema debe permitir consultar la cantidad de turnos pendientes en la cola. |
+| REQ-007 | El sistema debe permitir cancelar un turno generado antes de que sea atendido. *(Agregado después de la baseline v1.0, ver CHANGELOG)* |
 
 ## 4. Requisitos No Funcionales
 
@@ -36,3 +37,4 @@ interfaz gráfica en esta versión.
 | Versión | Fecha | Cambio |
 |---------|-------|--------|
 | 1.0 | 2026-07-27 | Versión inicial, aprobada como parte de la línea base v1.0 |
+| 1.1 (pendiente) | 2026-07-27 | Se agrega REQ-007 (cancelación de turno) como cambio posterior a la baseline v1.0 |
