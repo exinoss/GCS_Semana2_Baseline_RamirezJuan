@@ -1,0 +1,8 @@
+# Archivo de configuración de ejemplo — Sistema de Turnos
+# Copiar como "config.local" y ajustar valores reales antes de usar.
+# Este archivo NO contiene datos reales ni credenciales.
+
+TURNO_PREFIJO=T
+TURNO_INICIAL=1
+MAX_TURNOS_PENDIENTES=100
+ENTORNO=desarrollo
